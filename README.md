@@ -1,3 +1,9 @@
+# TrainingDec
+
+Repozytorium warsztatu "AI w programowaniu AL". Przykładowe rozszerzenie i zadania są w folderze [TransportOrders](TransportOrders/README.md).
+
+---
+
 # AL-Go Per Tenant Extension Template
 
 This template repository can be used for managing Per-tenant Extensions (PTEs) for Business Central.

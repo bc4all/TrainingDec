@@ -1,0 +1,30 @@
+{
+  "id": "e7fdf10c-e351-4398-80c6-1a933a044483",
+  "name": "AI Workshop Transport Orders",
+  "publisher": "BC4ALL",
+  "version": "1.0.0.0",
+  "brief": "Sample extension for the AI in AL development workshop.",
+  "description": "Transport orders with deliberately imperfect code. Used as refactoring, review and testing material.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "27.0.0.0",
+  "application": "27.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "16.0",
+  "target": "Cloud"
+}
